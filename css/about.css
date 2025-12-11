@@ -1,0 +1,130 @@
+.about-section {
+    padding: 100px 10%;
+    background: linear-gradient(to bottom, #F8FAFC, #E2EBF2);
+}
+
+.about-container {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.about-image {
+    flex: 1 1 300px;
+    text-align: center;
+}
+
+.about-image embed {
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.about-image p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #5A6872;
+}
+
+.about-image a {
+    color: #1E2A33;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.about-image a:hover {
+    color: #9AA6B2;
+}
+
+.about-content {
+    flex: 2 1 500px;
+}
+
+.about-content h1 {
+    font-size: 38px;
+    color: #9AA6B2;
+    margin-bottom: 25px;
+}
+
+.about-content h2 {
+    font-size: 26px;
+    color: #52606D;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #5A6872;
+    margin-bottom: 20px;
+}
+
+.about-content ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.about-content ul li {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.about-quote {
+    font-size: 20px;
+    font-style: italic;
+    color: #7A8794;
+    margin-top: 30px;
+    border-left: 4px solid #9AA6B2;
+    padding-left: 15px;
+}
+
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-content {
+        flex: unset;
+    }
+
+    .about-image {
+        margin-bottom: 30px;
+    }
+}
+
+
+.about-content strong:hover {
+    background-color: #BCCCDC;
+    color: #1E2A33;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.about-content ul li {
+    position: relative;
+}
+
+.about-content ul li:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+
+.about-content ul li[title]:hover::after {
+    content: attr(title);
+    position: absolute;
+    background: #9AA6B2;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    top: -35px;
+    left: 0;
+    white-space: nowrap;
+    font-size: 14px;
+    z-index: 10;
+}

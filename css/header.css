@@ -1,0 +1,89 @@
+/* Global style */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+header {
+    width: 100%;
+    padding: 20px 10%;
+    background-color: #9AA6B2; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #F8FAFC; 
+    letter-spacing: 2px;
+}
+
+
+nav {
+    display: flex;
+    gap: 30px; 
+}
+
+
+nav a {
+    font-size: 18px;
+    font-weight: 500;
+    color: #F8FAFC;
+    transition: 0.3s;
+    position: relative;
+}
+
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #F8FAFC;
+    transition: 0.3s;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+nav a:hover {
+    text-decoration: none;
+    color: #D9EAFD;
+}
+
+.footer{
+    text-align: center;
+    background-color: #9AA6B2;
+    color: #F8FAFC;
+    padding: 27px 12%;
+    font-size: 20px;
+    width: 100%;
+}
+
+::-webkit-scrollbar {
+    width: 15px;
+}
+   
+::-webkit-scrollbar-thumb {
+    background-color: #9AA6B2;
+}
+   
+::-webkit-scrollbar-track {
+    background-color: #F8FAFC;
+    width: 50px;
+}
+

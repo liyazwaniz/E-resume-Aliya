@@ -1,0 +1,209 @@
+.achievement-section, .volunteer-section {
+    padding: 80px 10%;
+    background-color: #F8FAFC;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    color: #9AA6B2;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.section-intro {
+    text-align: center;
+    font-size: 18px;
+    color: #5A6872;
+    max-width: 900px;
+    margin: 0 auto 50px auto;
+    line-height: 1.7;
+}
+
+
+.achievement-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #D9EAFD;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.card:hover {
+    background-color: #BCCCDC;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #1E2A33;
+}
+
+.card p {
+    font-size: 16px;
+    color: #52606D;
+}
+
+.cert-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 16px;
+    background-color: #9AA6B2;
+    color: white;
+    font-size: 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.cert-btn:hover {
+    background-color: #52606D;
+}
+
+
+.timeline {
+    position: relative;
+    margin: 50px auto;
+    padding-left: 40px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(to bottom, #52606D, #9AA6B2, #BCCCDC);
+    border-radius: 2px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.timeline-year {
+    position: absolute;
+    left: -140px;
+    font-weight: 700;
+    color: #52606D;
+    width: 120px;
+    text-align: right;
+    font-size: 16px;
+}
+
+.timeline-content {
+    background-color: #D9EAFD;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    transition: 0.3s ease;
+}
+
+.timeline-content:hover {
+    background-color: #BCCCDC;
+}
+
+.timeline-content h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #1E2A33;
+}
+
+.timeline-content p {
+    font-size: 16px;
+    color: #52606D;
+    margin: 0;
+}
+
+
+.horizontal-timeline {
+    display: flex;
+    overflow-x: auto;
+    padding: 20px 0;
+    gap: 20px;
+    scroll-behavior: smooth;
+}
+
+.horizontal-timeline::-webkit-scrollbar {
+    height: 8px;
+}
+
+.horizontal-timeline::-webkit-scrollbar-thumb {
+    background-color: #9AA6B2;
+    border-radius: 4px;
+}
+
+.horizontal-timeline::-webkit-scrollbar-track {
+    background: #E5EBF0;
+}
+
+.horizontal-timeline .timeline-item {
+    min-width: 300px;
+    background-color: #D9EAFD;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: left;
+}
+
+.horizontal-timeline .timeline-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.horizontal-timeline .timeline-year {
+    font-weight: 700;
+    color: #52606D;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.horizontal-timeline .timeline-item h3 {
+    font-size: 18px;
+    color: #1E2A33;
+    margin-bottom: 10px;
+}
+
+.horizontal-timeline .timeline-item p {
+    font-size: 16px;
+    color: #52606D;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .timeline {
+        padding-left: 20px;
+    }
+    .timeline-year {
+        position: static;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .timeline-content {
+        text-align: center;
+    }
+    .card {
+        width: 90%;
+    }
+    .horizontal-timeline {
+        flex-direction: column;
+        padding: 0;
+    }
+    .horizontal-timeline .timeline-item {
+        width: 90%;
+        margin: 0 auto 20px auto;
+    }
+}

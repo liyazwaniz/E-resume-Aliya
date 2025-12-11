@@ -1,0 +1,153 @@
+.education-section {
+    padding: 100px 10%;
+    background-color: #F8FAFC;
+}
+
+.edu-title {
+    text-align: center;
+    font-size: 38px;
+    color: #9AA6B2;
+    margin-bottom: 60px;
+    font-weight: 700;
+}
+
+.edu-intro {
+    text-align: center;
+    font-size: 18px;
+    color: #5A6872;
+    max-width: 900px;
+    margin: 20px auto 50px auto;
+    line-height: 1.7;
+    padding: 0 20px;
+}
+
+.timeline {
+    position: relative;
+    margin: 0 auto;
+    padding-left: 40px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(to bottom, #52606D, #9AA6B2, #BCCCDC);
+    border-radius: 2px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 80px;
+}
+
+.timeline-year {
+    position: absolute;
+    left: -140px;
+    font-weight: 700;
+    color: #52606D;
+    width: 120px;
+    text-align: right;
+    font-size: 16px;
+}
+
+.timeline-content {
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+
+.timeline-item.degree .timeline-content {
+    background: linear-gradient(to bottom, #D9EAFD, #BCCCDC);
+}
+
+
+.timeline-item.stam .timeline-content {
+    background: linear-gradient(to bottom, #C0D4E4, #9AA6B2);
+}
+
+
+.timeline-item.spm .timeline-content {
+    background: linear-gradient(to bottom, #E2EBF2, #D9EAFD);
+}
+
+.timeline-content:hover {
+    background-color: #BCCCDC;
+}
+
+.timeline-content h2 {
+    font-size: 22px;
+    margin: 15px 0 10px 0;
+    color: #1E2A33;
+}
+
+.timeline-content h2 a {
+    color: #1E2A33;
+    text-decoration: none;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.timeline-content h2 a:hover {
+    color: #9AA6B2;
+}
+
+.timeline-content p {
+    font-size: 16px;
+    color: #52606D;
+    margin-bottom: 8px;
+}
+
+/* Result styling */
+.edu-result-school {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 10px 0 5px 0;
+}
+
+.edu-result-grade, .edu-result-muet {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+.edu-logo {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 20px auto;
+    transition: transform 0.3s, box-shadow 0.3s, border 0.3s;
+    border: 3px solid transparent;
+}
+
+.edu-logo:hover {
+    transform: scale(1.15);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    border: 3px solid #9AA6B2;
+}
+
+@media (max-width: 900px) {
+    .timeline {
+        padding-left: 20px;
+    }
+    .timeline-year {
+        position: static;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .timeline-content {
+        text-align: center;
+    }
+    .edu-logo {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 15px;
+    }
+}
